@@ -1,0 +1,105 @@
+/* App.css */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Apply the background image here */
+.background {
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Centered card for the app */
+.App {
+  background: rgba(255, 255, 255, 0.15); /* Light glass */
+  backdrop-filter: blur(10px); /* Blur behind */
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  width: 400px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Header styling */
+.restaurant-header {
+  background-color: gray;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.restaurant-title {
+  font-family: 'Garamond', serif;
+  color: black;
+  font-size: 2rem;
+  margin: 0;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+form button {
+  background-color: gray;
+  color: black;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: gray;
+}
+
+/* List section */
+h2 {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background-color: gray;
+  padding: 12px;
+  border-left: 5px solid gray;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+li strong {
+  font-size: 1.1rem;
+  color: #000;
+}

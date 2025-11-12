@@ -1,0 +1,23 @@
+/* Header.css */
+
+.restaurant-header {
+  background: transparent;   /* ✅ No black */
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.restaurant-title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 3rem;
+  color: black;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* optional glow */
+  letter-spacing: 2px;
+}
+.restaurant-header {
+  background: transparent;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+}
